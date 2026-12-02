@@ -1,75 +1,80 @@
-# 🏋️ FitGuide – Fitness and Diet Tracker
+# 🏋️ FitGuide – Your Personal Fitness & Diet Companion
 
-## 📌 Project Overview
+## 📌 Overview
 
-FitGuide is a Python-based command-line application designed to help users manage their fitness journey, maintain personal profiles, track workouts, and monitor their progress.
+FitGuide is a lightweight, menu-driven Python program that keeps your fitness journey in one place — create a profile, log your workouts, record your progress, and let the app handle the rest with simple CSV storage.
 
-## 🎯 Problem Statement
+## ❓ Why FitGuide?
 
-Many individuals struggle to maintain consistent fitness routines and organize their fitness records. FitGuide aims to simplify fitness management through a centralized, user-friendly application.
+Staying consistent with fitness is hard, and keeping track of workouts, diet, and progress in random notes makes it harder. FitGuide brings all of that together in one simple command-line tool that anyone can use — no internet, no installation, just Python.
 
-## ✨ Key Features
+## ✨ Features
 
-- User profile management
-- Fitness and diet tracking
-- Workout logging
-- Progress monitoring
-- CSV-based data storage
-- Command-line interface
+- Create and manage your personal fitness profile
+- Log workouts session by session
+- Track diet and daily progress over time
+- Automatic CSV-based storage — your data stays on your device
+- Simple menu-driven CLI, easy for beginners to use
 
-## 🛠️ Technologies Used
+## 🛠️ Built With
 
-- Python 3
-- CSV File Handling
-- Command-Line Interface (CLI)
+- **Python 3** — core logic and program flow
+- **CSV file handling** — lightweight data storage
+- **Command-line interface** — run it from any terminal
 
-## 📂 Project Structure
+## 📂 Repository Structure
 
 ```
 FitGuide/
-├── Fit_Guide_project_final.py
-├── profiles.csv
-├── progress.csv
-├── workout_logs.csv
-└── README.md
+├── Fit_Guide_project_final.py   # main application
+├── profiles.csv                 # user profile data
+├── progress.csv                 # progress records
+├── workout_logs.csv             # workout history
+└── README.md                    # this file
 ```
 
-## 🚀 How to Run
+## 🚀 Getting Started
 
-1. Download or clone this repository.
-2. Ensure Python 3 is installed.
-3. Open the project folder in VS Code.
-4. Open the terminal and execute:
+1. Clone the repository:
+
+   ```
+   git clone https://github.com/bhawinsawant/FitGuide.git
+   ```
+
+2. Make sure **Python 3** is installed (`python --version`)
+3. Run the app:
 
    ```
    python Fit_Guide_project_final.py
    ```
 
-5. Follow the on-screen instructions.
+4. Follow the on-screen menu — that's it!
 
-## 📚 Learning Outcomes
+## 💡 What I Learned
 
-- Practical application of Python programming
-- Computational thinking and problem-solving
-- File handling and data management
-- Application development and debugging
+- Writing real, working Python programs end to end
+- File handling — reading and writing CSV data safely
+- Designing a program around user input and menu flows
+- Debugging and improving code through testing
 
-## 🎓 Academic Information
+## 🎓 Course & Submission Details
 
-- University: Bennett University
-- Programme: B.Tech Computer Science and Engineering
-- Subject: Computational Thinking and Python Programming
-- Course Code: CSAE100
-- Academic Year: 2026–2027
-- Student: Bhawin Sawant (S26CSEU1816)
+| | |
+|---|---|
+| University | Bennett University |
+| Programme | B.Tech Computer Science & Engineering |
+| Subject | Computational Thinking & Python Programming |
+| Course Code | CSAE100 |
+| Academic Year | 2026–2027 |
+| Submitted by | **Bhawin Sawant** (S26CSEU1816) |
 
-## 🔮 Future Enhancements
+## 🔮 Future Scope
 
-- Graphical User Interface (GUI)
-- Advanced fitness analytics
+- Graphical user interface (GUI)
+- Advanced fitness analytics and charts
 - Personalized workout recommendations
-- Database integration
+- Database integration (SQLite/MySQL)
 
 ---
 
-Developed as an academic Python programming project.
+Developed by **Bhawin Sawant** as part of the CSAE100 coursework at Bennett University.
